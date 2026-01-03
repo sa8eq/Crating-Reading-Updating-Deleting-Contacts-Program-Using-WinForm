@@ -1,0 +1,111 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sadeq\\Desktop\\Road Map\\Course 18\\Contacts Solution (Console app) - Find Contact\\Contacts - WinForms\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3BEC10-873A-4B81-A5B6-38E27254F149}|Contacts - WinForms.csproj|c:\\users\\sadeq\\desktop\\road map\\course 18\\contacts solution (console app) - find contact\\contacts - winforms\\contactaddeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3BEC10-873A-4B81-A5B6-38E27254F149}|Contacts - WinForms.csproj|solutionrelative:contactaddeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3BEC10-873A-4B81-A5B6-38E27254F149}|Contacts - WinForms.csproj|c:\\users\\sadeq\\desktop\\road map\\course 18\\contacts solution (console app) - find contact\\contacts - winforms\\contactaddeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE3BEC10-873A-4B81-A5B6-38E27254F149}|Contacts - WinForms.csproj|solutionrelative:contactaddeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3BEC10-873A-4B81-A5B6-38E27254F149}|Contacts - WinForms.csproj|c:\\users\\sadeq\\desktop\\road map\\course 18\\contacts solution (console app) - find contact\\contacts - winforms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3BEC10-873A-4B81-A5B6-38E27254F149}|Contacts - WinForms.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3BEC10-873A-4B81-A5B6-38E27254F149}|Contacts - WinForms.csproj|c:\\users\\sadeq\\desktop\\road map\\course 18\\contacts solution (console app) - find contact\\contacts - winforms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE3BEC10-873A-4B81-A5B6-38E27254F149}|Contacts - WinForms.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE3BEC10-873A-4B81-A5B6-38E27254F149}|Contacts - WinForms.csproj|c:\\users\\sadeq\\desktop\\road map\\course 18\\contacts solution (console app) - find contact\\contacts - winforms\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE3BEC10-873A-4B81-A5B6-38E27254F149}|Contacts - WinForms.csproj|solutionrelative:mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\sadeq\\Desktop\\Road Map\\Course 18\\Contacts Solution (Console app) - Find Contact\\Contacts - WinForms\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\sadeq\\Desktop\\Road Map\\Course 18\\Contacts Solution (Console app) - Find Contact\\Contacts - WinForms\\MainForm.Designer.cs",
+              "RelativeToolTip": "MainForm.Designer.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAASwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T08:01:58.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\sadeq\\Desktop\\Road Map\\Course 18\\Contacts Solution (Console app) - Find Contact\\Contacts - WinForms\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\sadeq\\Desktop\\Road Map\\Course 18\\Contacts Solution (Console app) - Find Contact\\Contacts - WinForms\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwB8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T07:59:44.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ContactAddEditForm.cs",
+              "DocumentMoniker": "C:\\Users\\sadeq\\Desktop\\Road Map\\Course 18\\Contacts Solution (Console app) - Find Contact\\Contacts - WinForms\\ContactAddEditForm.cs",
+              "RelativeDocumentMoniker": "ContactAddEditForm.cs",
+              "ToolTip": "C:\\Users\\sadeq\\Desktop\\Road Map\\Course 18\\Contacts Solution (Console app) - Find Contact\\Contacts - WinForms\\ContactAddEditForm.cs",
+              "RelativeToolTip": "ContactAddEditForm.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAD4v1cAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T07:57:11.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\sadeq\\Desktop\\Road Map\\Course 18\\Contacts Solution (Console app) - Find Contact\\Contacts - WinForms\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\sadeq\\Desktop\\Road Map\\Course 18\\Contacts Solution (Console app) - Find Contact\\Contacts - WinForms\\MainForm.cs [Design]",
+              "RelativeToolTip": "MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T07:57:00.027Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContactAddEditForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\sadeq\\Desktop\\Road Map\\Course 18\\Contacts Solution (Console app) - Find Contact\\Contacts - WinForms\\ContactAddEditForm.cs",
+              "RelativeDocumentMoniker": "ContactAddEditForm.cs",
+              "ToolTip": "C:\\Users\\sadeq\\Desktop\\Road Map\\Course 18\\Contacts Solution (Console app) - Find Contact\\Contacts - WinForms\\ContactAddEditForm.cs [Design]",
+              "RelativeToolTip": "ContactAddEditForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T06:32:59.219Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

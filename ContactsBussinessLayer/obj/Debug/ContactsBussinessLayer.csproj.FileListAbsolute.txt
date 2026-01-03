@@ -1,0 +1,9 @@
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactsBussinessLayer\bin\Debug\ContactsBussinessLayer.dll
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactsBussinessLayer\bin\Debug\ContactsBussinessLayer.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactsBussinessLayer\bin\Debug\ContactsDataAcessLayer.dll
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactsBussinessLayer\bin\Debug\ContactsDataAcessLayer.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactsBussinessLayer\obj\Debug\ContactsBussinessLayer.csproj.AssemblyReference.cache
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactsBussinessLayer\obj\Debug\ContactsBussinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactsBussinessLayer\obj\Debug\Contacts.F7E32F19.Up2Date
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactsBussinessLayer\obj\Debug\ContactsBussinessLayer.dll
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactsBussinessLayer\obj\Debug\ContactsBussinessLayer.pdb

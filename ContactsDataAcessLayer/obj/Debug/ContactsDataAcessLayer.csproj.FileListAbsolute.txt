@@ -1,0 +1,6 @@
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactsDataAcessLayer\bin\Debug\ContactsDataAcessLayer.dll
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactsDataAcessLayer\bin\Debug\ContactsDataAcessLayer.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactsDataAcessLayer\obj\Debug\ContactsDataAcessLayer.csproj.AssemblyReference.cache
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactsDataAcessLayer\obj\Debug\ContactsDataAcessLayer.csproj.CoreCompileInputs.cache
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactsDataAcessLayer\obj\Debug\ContactsDataAcessLayer.dll
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactsDataAcessLayer\obj\Debug\ContactsDataAcessLayer.pdb

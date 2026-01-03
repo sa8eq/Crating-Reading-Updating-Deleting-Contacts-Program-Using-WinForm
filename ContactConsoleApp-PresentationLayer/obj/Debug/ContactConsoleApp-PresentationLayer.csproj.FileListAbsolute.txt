@@ -1,0 +1,12 @@
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactConsoleApp-PresentationLayer\bin\Debug\ContactConsoleApp-PresentationLayer.exe.config
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactConsoleApp-PresentationLayer\bin\Debug\ContactConsoleApp-PresentationLayer.exe
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactConsoleApp-PresentationLayer\bin\Debug\ContactConsoleApp-PresentationLayer.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactConsoleApp-PresentationLayer\bin\Debug\ContactsBussinessLayer.dll
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactConsoleApp-PresentationLayer\bin\Debug\ContactsDataAcessLayer.dll
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactConsoleApp-PresentationLayer\bin\Debug\ContactsBussinessLayer.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactConsoleApp-PresentationLayer\bin\Debug\ContactsDataAcessLayer.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactConsoleApp-PresentationLayer\obj\Debug\ContactConsoleApp-PresentationLayer.csproj.AssemblyReference.cache
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactConsoleApp-PresentationLayer\obj\Debug\ContactConsoleApp-PresentationLayer.csproj.CoreCompileInputs.cache
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactConsoleApp-PresentationLayer\obj\Debug\ContactC.9FB9A9C0.Up2Date
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactConsoleApp-PresentationLayer\obj\Debug\ContactConsoleApp-PresentationLayer.exe
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\ContactConsoleApp-PresentationLayer\obj\Debug\ContactConsoleApp-PresentationLayer.pdb

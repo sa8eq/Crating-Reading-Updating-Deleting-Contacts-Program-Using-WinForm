@@ -1,0 +1,16 @@
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\Contacts - WinForms\bin\Debug\Contacts - WinForms.exe.config
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\Contacts - WinForms\bin\Debug\Contacts - WinForms.exe
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\Contacts - WinForms\bin\Debug\Contacts - WinForms.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\Contacts - WinForms\bin\Debug\ContactsBussinessLayer.dll
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\Contacts - WinForms\bin\Debug\ContactsDataAcessLayer.dll
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\Contacts - WinForms\bin\Debug\ContactsBussinessLayer.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\Contacts - WinForms\bin\Debug\ContactsDataAcessLayer.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\Contacts - WinForms\obj\Debug\Contacts - WinForms.csproj.AssemblyReference.cache
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\Contacts - WinForms\obj\Debug\Contacts___WinForms.Properties.Resources.resources
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\Contacts - WinForms\obj\Debug\Contacts - WinForms.csproj.GenerateResource.cache
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\Contacts - WinForms\obj\Debug\Contacts - WinForms.csproj.CoreCompileInputs.cache
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\Contacts - WinForms\obj\Debug\Contacts.7BDD39B1.Up2Date
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\Contacts - WinForms\obj\Debug\Contacts - WinForms.exe
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\Contacts - WinForms\obj\Debug\Contacts - WinForms.pdb
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\Contacts - WinForms\obj\Debug\Contacts___WinForms.ContactAddEditForm.resources
+C:\Users\sadeq\Desktop\Road Map\Course 18\Contacts Solution (Console app) - Find Contact\Contacts - WinForms\obj\Debug\Contacts___WinForms.MainForm.resources
